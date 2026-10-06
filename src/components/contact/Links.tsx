@@ -118,7 +118,7 @@ function Links() {
 				href={SOCIAL.github}
 				target="_blank"
 				id="div0"
-				className="inline-block h-14 w-14 p-2 backdrop-blur-sm border border-[rgba(0,0,0,0.3)] shadow-none rounded"
+				className="inline-block h-14 w-14 p-2 backdrop-blur-xs border border-[rgba(0,0,0,0.3)] shadow-none rounded-sm"
 				onMouseEnter={() => {
 					if (!isTouch) setHover(0);
 				}}
@@ -134,7 +134,7 @@ function Links() {
 			</Link>
 			<button
 				id="div1"
-				className="relative h-14 w-14 p-2 backdrop-blur-sm border border-[rgba(0,0,0,0.3)] shadow-none rounded cursor-pointer"
+				className="relative h-14 w-14 p-2 backdrop-blur-xs border border-[rgba(0,0,0,0.3)] shadow-none rounded-sm cursor-pointer"
 				onClick={async () => {
 					try {
 						await navigator.clipboard.writeText(SOCIAL.gmail);
@@ -174,7 +174,7 @@ function Links() {
 				href={SOCIAL.linkedin}
 				target="_blank"
 				id="div2"
-				className="h-14 w-14 p-2 backdrop-blur-sm border border-[rgba(0,0,0,0.3)] shadow-none rounded cursor-pointer"
+				className="h-14 w-14 p-2 backdrop-blur-xs border border-[rgba(0,0,0,0.3)] shadow-none rounded-sm cursor-pointer"
 				onMouseEnter={() => {
 					if (!isTouch) setHover(2);
 				}}

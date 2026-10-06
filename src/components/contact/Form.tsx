@@ -71,14 +71,14 @@ function Form() {
 		<form id="form_contact" className="flex flex-col gap-3">
 			<input
 				id="input_name"
-				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-none"
+				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-hidden"
 				placeholder="Name"
 				value={name}
 				onChange={(e) => setName(e.target.value)}
 			/>
 			<input
 				id="input_email"
-				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-none"
+				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-hidden"
 				type="email"
 				placeholder="Email"
 				value={email}
@@ -86,7 +86,7 @@ function Form() {
 			/>
 			<textarea
 				id="input_message"
-				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-none resize-y h-32 max-h-40 min-h-14"
+				className="w-full p-2 bg-black text-white border-[1.4px] border-white focus:outline-hidden resize-y h-32 max-h-40 min-h-14"
 				placeholder="Message"
 				value={message}
 				onChange={(e) => setMessage(e.target.value)}

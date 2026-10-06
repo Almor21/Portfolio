@@ -40,7 +40,7 @@ function Toast({
 
 	return (
 		<motion.div
-			className="fixed top-0 left-1/2 min-w-60 px-2 py-1 grid grid-cols-[auto_1fr] justify-center items-center bg-white shadow-[1px_1px_8px_rgba(0,0,0,0.25)] rounded-md select-none z-[10000]"
+			className="fixed top-0 left-1/2 min-w-60 px-2 py-1 grid grid-cols-[auto_1fr] justify-center items-center bg-white shadow-[1px_1px_8px_rgba(0,0,0,0.25)] rounded-md select-none z-10000"
 			initial={{
 				x: '-50%',
 				y: '-100%',

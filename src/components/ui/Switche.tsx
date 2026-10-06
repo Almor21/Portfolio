@@ -20,7 +20,7 @@ function Switche() {
 			onClick={handleClick}
 		>
 			<div
-				className="flex flex-row w-full h-full px-[0.15rem] py-1 bg-white border-2 border-black rounded-sm"
+				className="flex flex-row w-full h-full px-[0.15rem] py-1 bg-white border-2 border-black rounded-xs"
 				style={{
 					alignItems: mode === 'off' ? 'flex-start' : 'flex-end',
 				}}

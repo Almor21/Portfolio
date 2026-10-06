@@ -67,7 +67,7 @@ function SkillsPage() {
 						}}
 					/>
 				</motion.div>
-				<div className="relative min-h-[30rem] max-w-96 z-10 text-justify flex flex-col gap-2 justify-around p-4 rounded-r-lg border border-white bg-black">
+				<div className="relative min-h-120 max-w-96 z-10 text-justify flex flex-col gap-2 justify-around p-4 rounded-r-lg border border-white bg-black">
 					<p>
 						Here you can see the{' '}
 						<span className="font-bold">technologies</span> and{' '}

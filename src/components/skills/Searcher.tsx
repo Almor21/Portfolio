@@ -114,12 +114,12 @@ function Searcher({ className, mode }: { className?: string; mode: string }) {
 	}, [mode]);
 
 	if (loading) {
-		return <Loader className="h-[30rem]" />;
+		return <Loader className="h-120" />;
 	}
 
 	return (
 		<div
-			className={`${className} h-[30rem] grid grid-rows-[auto_1fr] gap-8`}
+			className={`${className} h-120 grid grid-rows-[auto_1fr] gap-8`}
 		>
 			<FilterBar areas={areas} set={(v) => setSelected(v)} />
 			{actualMode === 'skills'

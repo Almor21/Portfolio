@@ -85,7 +85,7 @@ function Header() {
 	return (
 		<>
 			<header
-				className="sticky w-full top-0 z-[1000] flex justify-center max-md:bg-black border-[rgba(255,255,255,0.1)]"
+				className="sticky w-full top-0 z-1000 flex justify-center max-md:bg-black border-[rgba(255,255,255,0.1)]"
 				style={{
 					borderBottomWidth: progress,
 					backdropFilter: `blur(${3 * progress

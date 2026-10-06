@@ -59,7 +59,7 @@ function Card() {
 						/>
 					</div>
 				</div>
-				<div className="relative grid max-w-[20.5rem] max-md:max-w-72">
+				<div className="relative grid max-w-82 max-md:max-w-72">
 					<div className="relative h-24 w-48 max-md:w-full">
 						<Image
 							src={'/Presentation.svg'}

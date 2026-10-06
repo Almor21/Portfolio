@@ -36,14 +36,14 @@ function Modal({
 
 	return (
 		<motion.dialog
-			className="fixed rounded-lg min-h-20 min-w-40 p-8 grid grid-rows-[auto_auto_1fr] bg-white backdrop:bg-black backdrop:opacity-40 focus:outline-none shadow-[2px_4px_7px_3px_rgb(0,0,0,0.5)]"
+			className="fixed rounded-lg min-h-20 min-w-40 p-8 grid grid-rows-[auto_auto_1fr] bg-white backdrop:bg-black backdrop:opacity-40 focus:outline-hidden shadow-[2px_4px_7px_3px_rgb(0,0,0,0.5)]"
 			style={{
 				scale,
 			}}
 			ref={dialogRef || null}
 		>
 			<button
-				className="absolute bg-black w-5 h-5 top-5 right-5 rounded-full focus:outline-none"
+				className="absolute bg-black w-5 h-5 top-5 right-5 rounded-full focus:outline-hidden"
 				onClick={() => close()}
 			>
 				<span className="absolute h-1 w-2/3 top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white rotate-45" />

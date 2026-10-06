@@ -157,7 +157,7 @@ function Presentation() {
 					}}
 				>
 					<motion.div
-						className="absolute left-0 top-0 bg-white h-full w-1 transition-all duration-[400ms] ease-out"
+						className="absolute left-0 top-0 bg-white h-full w-1 transition-all duration-400 ease-out"
 						animate={
 							animation === 1
 								? {
@@ -187,7 +187,7 @@ function Presentation() {
 					}}
 				>
 					<motion.div
-						className="absolute right-0 max-md:left-0 top-0 bg-white h-full w-1 transition-all duration-[400ms] ease-out"
+						className="absolute right-0 max-md:left-0 top-0 bg-white h-full w-1 transition-all duration-400 ease-out"
 						animate={
 							animation === 2
 								? {
@@ -217,7 +217,7 @@ function Presentation() {
 					}}
 				>
 					<motion.div
-						className="absolute left-0 top-0 bg-white h-full w-1 transition-all duration-[400ms] ease-out"
+						className="absolute left-0 top-0 bg-white h-full w-1 transition-all duration-400 ease-out"
 						animate={
 							animation === 3
 								? {

@@ -81,7 +81,7 @@ function Navbar() {
 			>
 				<motion.div
 					className={
-						'bg-white rounded-r-3xl z-[1000]' +
+						'bg-white rounded-r-3xl z-1000' +
 						(minMode ? ' rounded-3xl' : '')
 					}
 					onMouseEnter={() => {
@@ -115,7 +115,7 @@ function Navbar() {
 										(!select && !minMode
 											? 'transition-all duration-300 hover:bg-[rgba(205,205,205,0.34)]'
 											: '') +
-										' relative rounded-xl focus:outline-none px-2 py-1'
+										' relative rounded-xl focus:outline-hidden px-2 py-1'
 									}
 								>
 									{select && (
